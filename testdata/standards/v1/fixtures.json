@@ -1,0 +1,11 @@
+{
+  "source_version": "repository-fixed-v1",
+  "source_link": "PROJECT_SPEC.md",
+  "cases": [
+    {"name": "release", "purity": 99.1, "germination": 91.0, "moisture": 10.5, "contamination": "NONE"},
+    {"name": "return", "purity": 80.0, "germination": 90.0, "moisture": 10.5, "contamination": "NONE"},
+    {"name": "quarantine", "purity": 99.0, "germination": 90.0, "moisture": 10.5, "contamination": "CONFIRMED"},
+    {"name": "parallel_delta", "purity_replicates": [99.0, 96.5], "germination": 90.0, "moisture": 10.5},
+    {"name": "critical_retest", "purity": 96.5, "germination": 90.0, "moisture": 10.5}
+  ]
+}
